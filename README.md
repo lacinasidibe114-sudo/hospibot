@@ -1,9 +1,19 @@
-# 🏥 HospiBot - Système de Navigation Robotique Hospitalière
+<div align="center">
 
-[![ROS2](https://img.shields.io/badge/ROS2-Humble-blue)](https://docs.ros.org/en/humble/)
-[![Gazebo](https://img.shields.io/badge/Gazebo-11-orange)](https://classic.gazebosim.org/)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-green)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-Apache%202.0-yellow)](LICENSE)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:070A10,55:0B2A33,100:0FB5A0&text=HospiBot&fontColor=E8F3F1&fontSize=46&fontAlignY=36&desc=Navigation%20autonome%20en%20milieu%20hospitalier&descAlignY=57&descSize=17&animation=fadeIn" alt="HospiBot : Navigation autonome en milieu hospitalier" width="100%" />
+
+<p>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/Nav2-navigation-0B7285?style=flat-square" alt="Nav2 navigation" />
+  <img src="https://img.shields.io/badge/SLAM-slam__toolbox-0B7285?style=flat-square" alt="SLAM slam_toolbox" />
+  <img src="https://img.shields.io/badge/Gazebo-Classic%2011-F58113?style=flat-square" alt="Gazebo Classic 11" />
+  <img src="https://img.shields.io/badge/Flask-API%20REST-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask API REST" />
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+</p>
+
+<p><b><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · <a href="https://github.com/lacinasidibe114-sudo">Tous mes projets</a></b></p>
+
+</div>
 
 **HospiBot** est un système complet de navigation robotique autonome conçu pour guider les patients et visiteurs dans les établissements hospitaliers. Le projet combine robotique mobile (ROS2), simulation (Gazebo), interfaces utilisateur (Android & Web) et intelligence artificielle pour offrir une solution moderne de navigation hospitalière.
 
@@ -854,5 +864,15 @@ limitations under the License.
 **Fait avec ❤️ par l'équipe HospitalBot**
 
 [⬆ Retour en haut](#-hospibot---système-de-navigation-robotique-hospitalière)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
+
+<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
 
 </div>
